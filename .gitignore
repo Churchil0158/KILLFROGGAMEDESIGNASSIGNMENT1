@@ -1,41 +1,12 @@
-# Unity Game Files
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]user[Ss]ettings/
-
-# Visual Studio
-*.csproj
-*.unityproj
-*.sln
-*.suo
-*.tmp
-*.user
-*.userprefs
-
-# OS Files
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# Executables
-*.exe
-*.app
-*.dll
-*.so
-*.dylib
-
-# Builds
-*.apk
-*.aab
-*.unitypackage
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-*.bak
-*.backup
+/[Ll]ibrary/ 
+/[Tt]emp/ 
+/[Oo]bj/ 
+/[Bb]uild/ 
+/[Bb]uilds/ 
+/[Ll]ogs/ 
+/[Uu]ser[Ss]ettings/ 
+/[Mm]emoryCaptures/ 
+/[Aa]ssets/AssetStoreTools* 
+/[Pp]ackages/ 
+/[Aa]ssets/Recovery*/ 
+/vscode/ 
